@@ -135,6 +135,9 @@ fi
 ## OLD VERSION, PRE v0.16
 #. "$HOME/.asdf/asdf.sh"
 #. "$HOME/.asdf/completions/asdf.bash"
+## NEW VERSION
+export ASDF_DATA_DIR="/home/stratigos/.asdf"
+export PATH="$ASDF_DATA_DIR/shims:$PATH"
 
 # Rust Cargo Pkg Manager
 . "$HOME/.cargo/env"
