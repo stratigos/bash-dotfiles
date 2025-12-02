@@ -131,10 +131,12 @@ fi
 
 # [[ -s "/home/tm/.gvm/scripts/gvm" ]] && source "/home/tm/.gvm/scripts/gvm"
 
-# ASDF
-. "$HOME/.asdf/asdf.sh"
-. "$HOME/.asdf/completions/asdf.bash"
+#ASDF
+## OLD VERSION, PRE v0.16
+#. "$HOME/.asdf/asdf.sh"
+#. "$HOME/.asdf/completions/asdf.bash"
 
+# Rust Cargo Pkg Manager
 . "$HOME/.cargo/env"
 
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
