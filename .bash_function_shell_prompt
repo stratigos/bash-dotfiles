@@ -1,5 +1,5 @@
 # This file facilitates swapping between a shell prompt that looks cool, and
-# one that VS Code shared terminals wont puke over.
+# one that VS Code shared terminals wont freak-out over.
 
 function gitPromptInfo() {
   current_branch=$(git cb 2> /dev/null)
