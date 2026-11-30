@@ -15,8 +15,8 @@ esac
 # append to the history file, don't overwrite it
 shopt -s histappend
 export HISTTIMEFORMAT="%F-%R%t"
-export HISTFILESIZE=75000
-export HISTSIZE=75000
+export HISTFILESIZE=99999
+export HISTSIZE=99999
 
 # check the window size after each command and, if necessary,
 # update the values of LINES and COLUMNS.
